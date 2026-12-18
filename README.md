@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="images/banner.png" width="800">
+</p>
 # skin-cancer-detection.
 Deep learning project that classifies 7 types of skin lesions from dermatoscopic images using a CNN (TensorFlow/Keras) on the HAM10000 dataset.
 ## Dataset
